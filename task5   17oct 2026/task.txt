@@ -1,0 +1,87 @@
+// task 1.1
+public class Student {
+    String name;
+    int id;
+    double gpa;
+
+    public Student(String name, int id, double gpa) {
+        this.name = name;
+        this.id = id;
+        this.gpa = gpa;
+    }
+
+    public static void main(String[] args) {
+        Student s = new Student("ABDullah", 01, 90.1);
+        System.out.println(s.name);
+        System.out.println(s.id);
+        System.out.println(s.gpa);
+    }
+}
+
+
+
+// task 2.1
+public class Main {
+    public static void main(String[] args) {
+        String name = "Nuggets";
+        int quantity = 30;
+        double unitPrice = 2.99;
+        boolean inStock = true;
+
+        System.out.println(name);
+        System.out.println(quantity);
+        System.out.println(unitPrice);
+        System.out.println(inStock);
+
+        double d = 7.9;
+        int casted = (int) d;
+        long rounded = Math.round(d);
+
+        System.out.println(casted);
+        System.out.println(rounded);
+        
+        byte b = (byte) 130;
+        System.out.println(b);
+    }
+}
+
+
+// task 3.1
+public class Main {
+    public static void main(String[] args) {
+        int seconds = 4000;
+        int hours = seconds / 3600;
+        int minutes = (seconds % 3600) / 60;
+        int remainingSeconds = seconds % 60;
+        System.out.println(hours + " hours, " + minutes + " minutes, " + remainingSeconds + " seconds");
+        
+        int c = 37;
+        double f = c * 9.0 / 5 + 32;
+        System.out.println(f);
+
+        in result = 10 - 2 * 3 + 8 / 4 % 3 ;
+        System.out.println(result);
+    }
+}
+
+
+//task 4.1
+public class Main {
+    public static void main(String[] args) {
+        String email = "brawlstars228200709@hotmail.com";
+        int at = email.indexOf("@");
+        String username = email.substring(0, at);
+        String domain = email.substring(at + 1);
+        System.out.println(username);
+        System.out.println(domain);
+
+        String word = "ABDullah";
+        String lower = word.toLowerCase();
+        boolean isPalindrome = lower.equals(new StringBuilder(lower).reverse().toString());
+        System.out.println(isPalindrome);
+
+        String item = "Kofe";
+        double price = 0.70;
+        System.out.printf("%-12s%8.2f%n", item, price);
+    }
+}

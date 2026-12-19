@@ -1,0 +1,161 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f3ece4;
+  font-family: Georgia, serif;
+  color: #2c1a11;
+}
+
+header {
+  background-color: #43281c;
+  color: #fff;
+  text-align: center;
+  padding: 25px 10px;
+}
+
+header h1 {
+  font-family: 'Caveat', cursive;
+  font-size: 45px;
+  font-weight: normal;
+}
+
+header h1 i {
+  color: #e5989b;
+  margin-right: 8px;
+}
+
+header p {
+  font-family: Arial, sans-serif;
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  font-style: italic;
+  margin-top: 5px;
+  color: #e8d0b5;
+}
+
+main {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 15px;
+}
+
+section {
+  background-color: #fff;
+  border: 1px solid #e0d0c0;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 20px;
+  font-weight: bold;
+  border-left: 4px solid #e07a5f;
+  padding-left: 10px;
+  margin-bottom: 20px;
+  margin-top: 10px;
+}
+
+section > h2:first-child {
+  margin-top: 0;
+}
+
+.font-boxes {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.card {
+  flex: 1;
+  background-color: #fdf6e2;
+  border: 1px solid #f2e3be;
+  padding: 12px;
+}
+
+.card span {
+  display: block;
+  font-size: 11px;
+  color: #8c7b6c;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 16px;
+  line-height: 1.3;
+}
+
+.f-serif p { font-family: "Times New Roman", serif; }
+.f-sans p { font-family: Arial, sans-serif; }
+.f-mono p { font-family: "Courier New", monospace; }
+.f-audio p { font-family: 'Audiowide', cursive; font-size: 14px; }
+
+.font-demo p {
+  margin-bottom: 12px;
+  font-size: 15px;
+}
+
+.fs-normal { font-style: normal; }
+.fs-italic { font-style: italic; }
+.fs-bold { font-weight: bold; }
+.fs-smallcaps { font-variant: small-caps; }
+
+.menu-list {
+  list-style: none;
+}
+
+.menu-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px dashed #d1c2b4;
+  font-size: 16px;
+}
+
+.menu-list i {
+  color: #43281c;
+  margin-right: 12px;
+  width: 20px;
+  text-align: center;
+}
+
+.price {
+  color: #e07a5f;
+  font-weight: bold;
+}
+
+.contact-info p {
+  margin-bottom: 12px;
+  font-size: 15px;
+  display: flex;
+  align-items: center;
+}
+
+.contact-info i {
+  color: #e07a5f;
+  margin-right: 12px;
+  width: 20px;
+  text-align: center;
+}
+
+.socials {
+  display: flex;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.social-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  background-color: #43281c;
+  color: #fff;
+  border-radius: 50%;
+  font-size: 14px;
+}
